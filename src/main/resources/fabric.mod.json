@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "totemswap",
+  "version": "1.0.0",
+  "name": "Totem Swap",
+  "environment": "client",
+  "entrypoints": { "client": ["totemswap.TotemSwap"] },
+  "depends": { "minecraft": "1.21.11", "fabric-api": "*" }
+}
